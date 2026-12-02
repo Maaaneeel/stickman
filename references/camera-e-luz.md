@@ -1,4 +1,8 @@
-# Câmera aprovada e iluminação em revisão
+# Câmera e iluminação aprovadas; personagens em revisão
+
+## Decisão de 02/12/2026
+
+O usuário aprovou explicitamente a iluminação da V6 de Balaão: EEVEE, sol quente, preenchimento suave, recorte no anjo e sombras de contato. A revisão solicitada preserva essa luz, animais, objetos e cenário em 3D, com personagens humanos desenhados em 2D na linguagem do Salomão. O usuário aprovou posteriormente o desenho dos personagens da V7 e pediu corrigir pose montada, braços e giros. A orientação automática para a câmera foi rejeitada: o desenho precisa apresentar perfil e costas conforme o rig gira.
 
 ## Decisão de 30/11/2026
 
@@ -13,13 +17,13 @@ O usuário aprovou explicitamente o jogo de câmera do teste Balaão de dez segu
 - Use uma trajetória contínua de posição, alvo e lente, com aceleração e desaceleração suaves. Escolha poucos cortes quando a história realmente precisar. Uma nova cena pode ser revelada pelo voo ou pelo trecho oculto de uma passagem de tempo.
 - Cada ângulo tem uma ação e uma descoberta. Faça o gesto e seu efeito visíveis antes de conduzir o olhar para outro ponto. Adapte distâncias e tempos à duração e ao tamanho dos personagens.
 
-## O que corrigir da iluminação
+## Histórico da correção de iluminação
 
 A fonte do teste usa Workbench com luz de estúdio, sombras e cavity habilitados. Essa configuração determina o sombreado. O usuário descreveu o resultado como mais escuro e pior que a referência. O tempo de render é insuficiente para explicar essa mudança de aparência.
 
 Use o Salomão como referência de acabamento. A próxima revisão deve buscar rostos brancos legíveis, luz principal identificável, preenchimento que preserve olhos e boca e separação entre personagem, roupa, sela e cenário. Mantenha outlines legíveis e sombras de contato. O anjo pode ter uma luz de revelação coerente com a cena.
 
-Teste os enquadramentos extremos antes do render completo. Compare montado, descida, contato e revelação em tamanho de celular. Se o Workbench limitar a direção da luz, teste EEVEE com materiais estilizados e iluminação controlada. O motor e os valores de luz permanecem parâmetros em teste até o usuário avaliar o resultado.
+Teste os enquadramentos extremos antes do render completo. Compare montado, descida, contato e revelação em tamanho de celular. O resultado aprovado é a iluminação EEVEE da V6. Adapte sua direção ao cenário de cada episódio, mantendo rostos legíveis, volumes cartoon e sombras coerentes.
 
 ## Evidências locais do projeto de origem
 
