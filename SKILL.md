@@ -9,6 +9,8 @@ Prioridade confirmada em 30/11/2026, em ordem de importância — gráficos, jog
 
 Leia [Câmera aprovada e iluminação](references/camera-e-luz.md) ao dirigir os planos e escolher o render. Leia [Direção e roteiro](references/roteiro-e-direcao.md) para escrever e dirigir. Leia [Blender e pipeline](references/blender-e-pipeline.md) para render e verificações.
 
+Para as legendas, siga [Legendas palavra por palavra](references/legendas.md): preserve o desenho e o salto de entrada do teste Balaão, sincronizando cada palavra com o áudio final. O usuário pediu explicitamente que esse estilo fosse registrado em 02/12/2026.
+
 ## Entrada
 
 Se já houver áudio anexado, vá para a montagem. Use o texto final que o acompanha para alinhar as palavras. Se não houver áudio e o ponto de partida estiver indefinido, pergunte uma vez “De onde vamos começar?”, com as opções de áudio pronto, roteiro que precisa de narração, ou ideias e roteiro.
